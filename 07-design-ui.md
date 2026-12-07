@@ -62,6 +62,7 @@
 -   [Calendar Icons Generator](https://calendariconsgenerator.app/) - Generate an entire year's worth of unique icons in a single click, absolutely FREE
 -   [Canva](https://canva.com) - Free online design tool to create visual content.
 -   [CodedThemes](https://codedthemes.com/) - Offers a well-crafted admin dashboard & and UI kits designed to simplify and speed up modern web development.
+-   [Device Tool Shed Screen Resolution Checker](https://devicetoolshed.com/screen-resolution/) - Reports display and viewport dimensions and device pixel ratio for checks on real devices.
 -   [Excalidraw](https://excalidraw.com/) - A free online drawing document web page with free save to local and export support.
 -   [figma.com](https://www.figma.com) - Online, collaborative design tool for teams; free tier includes unlimited files and viewers with a max of 2 editors and three projects.
 -   [Flows](https://flows.sh/) - A fully customizable product adoption platform for building onboarding and user engagement experiences. Free for up to 250 monthly tracked users.
