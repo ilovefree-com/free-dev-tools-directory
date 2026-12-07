@@ -79,6 +79,7 @@
 -   [Shadcn Studio](https://shadcnstudio.com/theme-editor) - Preview your theme changes across different components and layouts.
 -   [smartmockups.com](https://smartmockups.com/) - Create product mockups, 200 free mockups.
 -   [TeleportHQ](https://teleporthq.io/) - Low-code Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to instantly create and publish headless static websites. Three free projects, unlimited collaborators, and free code export.
+- [Text Tool Shed Lorem Ipsum Generator](https://texttoolshed.com/lorem-ipsum-generator/) - Generate placeholder paragraphs or lists to test text layout in a prototype.
 -   [Themeselection](https://themeselection.com/) - Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template,
 -   [Unicorn Platform](https://unicornplatform.com/) - Effortless landing page builder with hosting. One website for free.
 -   [Updrafts.app](https://updrafts.app) - WYSIWYG website builder for tailwindcss-based designs. Free for non-commercial usage.
