@@ -107,7 +107,7 @@
 ### Crash and Exception Handling
 
 -   [Axiom](https://axiom.co/) - Store up to 0.5 TB of logs with 30-day retention. Includes integrations with platforms like Vercel and advanced data querying with email/Discord notifiers.
--   [Bugsink](https://www.bugsink.com/) - Error-tracking with Sentry-SDK compatability. Free for up to 5,000 errors/month, or unlimited use when self-hosted.
+-   [Bugsink](https://www.bugsink.com/) — Error tracking with Sentry SDKs. Free hosted plan for one developer and up to 15,000 incoming errors per month. Also free to self-host.
 -   [bugsnag.com](https://www.bugsnag.com/) - Free for up to 2,000 errors/month after the initial trial
 -   [CatchJS.com](https://catchjs.com/) - JavaScript error tracking with screenshots and click trails. Free for open-source projects.
 -   [elmah.io](https://elmah.io/) - Error logging and uptime monitoring for web developers. Free Small Business subscription for open-source projects.
