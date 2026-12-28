@@ -169,6 +169,7 @@
 
 ### Generative AI
 
+-   [AI Model Tester](https://aimodeltester.com/) - Compare number-choice patterns in replies from three fresh chats with reference patterns from AI models. The reply comparison is free and requires no account or API key.
 -   [Arize AI](https://arize.com/) - Machine learning observability for model monitoring and root-causing issues such as data quality and performance drift. Free up to two models.
 -   [Audio Enhancer](https://voice-clone.org/tools/audio-enhancer) - AI-powered audio enhancer SaaS that removes noise and echo while preserving natural vocal clarity. totally Free: unlimited one-click enhancements, no login required, supports MP3/WAV/FLAC
 -   [Braintrust](https://www.braintrustdata.com/) - Evals, prompt playground, and data management for Gen AI. Free plan gives upto 1,000 private eval rows/week.
